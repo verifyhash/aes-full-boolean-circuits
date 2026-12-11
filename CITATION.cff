@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these AES Boolean circuits, please cite this release."
+title: "Full AES-128, AES-192 & AES-256 Boolean Circuits (0 NOT Gates): 5,600 ANDs, 26,456 Gates, AD 30, and GD 148"
+version: "1.0.0"
+date-released: "2026-12-11"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/aes-full-boolean-circuits"

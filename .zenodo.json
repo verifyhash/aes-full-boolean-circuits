@@ -1,0 +1,22 @@
+{
+  "title": "Full AES-128, AES-192 & AES-256 Boolean Circuits (0 NOT Gates): 5,600 ANDs, 26,456 Gates, AD 30, and GD 148",
+  "upload_type": "software",
+  "description": "<p>Twenty-four verified FIPS PUB 197 full-encryption (with key expansion) Boolean circuits strictly over {AND, XOR, XNOR} (zero NOT gates, zero dead gates) for AES-128, AES-192, and AES-256, compiled from NIST usnistgov/Circuits Oct-2026 S-boxes and MixColumns using deferred-polarity zero-gate RCON folding and prefix-balanced key-schedule scheduling. Across AES-128/192/256, improves every headline metric of NIST's Sep-2026 aes-encipher/ table: down to 5,600/6,272/7,728 ANDs (30,656/34,784/42,384g), 26,456/30,080/36,588 total gates, 7,000/7,840/9,660 ANDs at AD 30/36/42 (GD 168/202/236 with zero key-schedule stall), and GD 148/178/208. Per-circuit trade-offs are documented in README.md; no claim of proven global lower-bound optimality is made.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "AES-128",
+    "AES-192",
+    "AES-256",
+    "FIPS 197",
+    "Boolean circuit",
+    "multiplicative complexity",
+    "AND-depth",
+    "MPC"
+  ],
+  "version": "1.0.0"
+}
